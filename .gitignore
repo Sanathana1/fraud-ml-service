@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ML artifacts cache
+*.pkl
+
+# OS
+.DS_Store
+
+# Logs
+*.log
